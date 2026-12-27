@@ -1,0 +1,37 @@
+# Private SSH keys and certificates (NEVER commit these)
+*.pem
+*.ppk
+*.key
+*.crt
+*.pub
+id_rsa*
+id_ed25519*
+
+# AWS credentials and local CLI configs
+.aws/
+credentials
+config.local
+*-credentials.csv
+rootkey.csv
+
+# Environment variables and secrets
+.env
+.env.*
+*.secret
+secrets.*
+
+# Temporary AWS CLI JSON files
+cloudforge-lt.json
+*-tmp.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
